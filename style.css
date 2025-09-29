@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1a33;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    background-color: #1c2a4a;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+label {
+    font-size: 1.1em;
+}
+
+input[type="date"], button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #4f6a9e;
+    font-size: 1em;
+}
+
+input[type="date"] {
+    background-color: #0b1a33;
+    color: #e0e0e0;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#media-container img,
+#media-container iframe {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+    border: 2px solid #4f6a9e;
+}
+
+#apod-explanation {
+    text-align: left;
+    line-height: 1.6;
+    margin-top: 20px;
+    color: #cccccc;
+}
+
+#error-message {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}

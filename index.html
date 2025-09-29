@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA APOD Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1>NASA Astronomy Picture of the Day</h1>
+        <div class="controls">
+            <label for="date-picker">Select a Date:</label>
+            <input type="date" id="date-picker">
+            <button id="fetch-button">Get Picture</button>
+        </div>
+        
+        <div id="apod-container" class="hidden">
+            <h2 id="apod-title"></h2>
+            <p id="apod-date"></p>
+            <div id="media-container">
+                </div>
+            <p id="apod-explanation"></p>
+        </div>
+        <div id="loading-spinner" class="hidden"></div>
+        <p id="error-message"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
